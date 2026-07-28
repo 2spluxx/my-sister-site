@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Майстерня Котляр | Дар'я та хороші штучки</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Nunito for cozy, warm vibes -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FDFBF7',
+                        warmSand: '#F4EFEB',
+                        earth: '#5A4A42',
+                        terra: '#C86D51',
+                        sage: '#8A9A86',
+                        softYellow: '#F7EBE1'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Nunito"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cream text-earth font-sans antialiased selection:bg-sage selection:text-white">
+
+    <!-- Навігація -->
+    <header class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-warmSand">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-xl font-bold tracking-wide text-earth hover:text-terra transition">
+                🌿 Майстерня Котляр
+            </a>
+            <nav class="hidden md:flex gap-8 text-sm font-semibold tracking-wider uppercase">
+                <a href="#about" class="hover:text-terra transition">Про мене</a>
+                <a href="#gallery" class="hover:text-terra transition">Портфоліо</a>
+                <a href="#shop" class="hover:text-terra transition">Крамничка</a>
+                <a href="#contacts" class="hover:text-terra transition">Контакти</a>
+            </nav>
+            <a href="https://instagram.com/daria.kotliart" target="_blank" class="bg-terra text-white px-5 py-2.5 rounded-full text-sm font-semibold shadow-sm hover:bg-earth transition">
+                Написати в Instagram
+            </a>
+        </div>
+    </header>
+
+    <!-- Головний екран (Hero) -->
+    <section class="relative py-20 md:py-32 overflow-hidden bg-gradient-to-b from-softYellow/50 to-cream">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="inline-block bg-sage/20 text-sage px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest">
+                    Ілюстраторка &middot; Львів
+                </span>
+                <h1 class="font-serif text-4xl md:text-6xl font-bold leading-tight text-earth">
+                    Дар'я та <br><span class="italic text-terra font-normal">хороші штучки</span> ✦
+                </h1>
+                <p class="text-lg text-earth/80 max-w-lg font-light leading-relaxed">
+                    «Якщо вам припало до серця щось з моєї краси, буду дуже рада та вдячна замовленню». 
+                </p>
+                <div class="flex flex-wrap gap-4 pt-2">
+                    <a href="#shop" class="bg-earth text-cream px-8 py-3.5 rounded-full font-semibold shadow-md hover:bg-terra transition">
+                        Переглянути крамничку
+                    </a>
+                    <a href="#gallery" class="border border-earth/30 px-8 py-3.5 rounded-full font-semibold hover:border-earth transition">
+                        Портфоліо
+                    </a>
+                </div>
+            </div>
+            <div class="relative flex justify-center">
+                <div class="w-72 h-96 md:w-80 md:h-[420px] bg-warmSand rounded-3xl overflow-hidden shadow-xl border-4 border-white rotate-2 hover:rotate-0 transition duration-500 flex items-center justify-center text-earth/40">
+                    <!-- Заглушка для фото художника или атмосферной работы -->
+                    <div class="text-center p-6">
+                        <span class="text-5xl block mb-2">🎨</span>
+                        <p class="text-sm font-serif italic">Акварельна атмосфера та лісові дива</p>
+                    </div>
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-lg border border-warmSand hidden sm:block">
+                    <p class="text-xs font-bold text-terra">✦ 8 років творчості</p>
+                    <p class="text-xs text-earth/70">Тепло в кожному малюнку</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Про мене -->
+    <section id="about" class="py-24 bg-warmSand/50">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-8">
+            <h2 class="font-serif text-3xl md:text-4xl font-bold">Про мене та мою творчість</h2>
+            <div class="w-16 h-0.5 bg-terra mx-auto"></div>
+            <p class="text-lg md:text-xl font-light leading-relaxed text-earth/90">
+                Мене звати Дар'я, я ілюстраторка та власниця <b>Майстерні Котляр</b> — онлайн-крамнички з всякими красивими штуками. Малювати я почала не з дитинства, та це сильна любов, що триває вже 8 років.
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 pt-6">
+                <div class="bg-cream p-6 rounded-2xl shadow-sm border border-warmSand">
+                    <span class="text-3xl block mb-2">🌿</span>
+                    <h3 class="font-bold text-sm mb-1">Акварель і коллажі</h3>
+                    <p class="text-xs text-earth/70">Живі та теплі текстури</p>
+                </div>
+                <div class="bg-cream p-6 rounded-2xl shadow-sm border border-warmSand">
+                    <span class="text-3xl block mb-2">🐸</span>
+                    <h3 class="font-bold text-sm mb-1">Лісові мотиви</h3>
+                    <p class="text-xs text-earth/70">Котики, жабки, мишенята</p>
+                </div>
+                <div class="bg-cream p-6 rounded-2xl shadow-sm border border-warmSand">
+                    <span class="text-3xl block mb-2">📦</span>
+                    <h3 class="font-bold text-sm mb-1">Поліграфія</h3>
+                    <p class="text-xs text-earth/70">Листівки, стікери, мерч</p>
+                </div>
+                <div class="bg-cream p-6 rounded-2xl shadow-sm border border-warmSand">
+                    <span class="text-3xl block mb-2">✨</span>
+                    <h3 class="font-bold text-sm mb-1">Ярмарки</h3>
+                    <p class="text-xs text-earth/70">Живі зустрічі та затишок</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея / Портфоліо -->
+    <section id="gallery" class="py-24">
+        <div class="max-w-6xl mx-auto px-6 space-y-12">
+            <div class="text-center space-y-3">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold">Галерея робіт</h2>
+                <p class="text-earth/70">Шматочки краси, створені з любов'ю</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                <!-- Карточка работы 1 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition border border-warmSand">
+                    <div class="h-72 bg-softYellow flex items-center justify-center text-earth/40 group-hover:scale-105 transition duration-300">
+                        <span class="text-sm font-serif italic">Лісові історії (акварель)</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg mb-1">Закохані їжачки</h3>
+                        <p class="text-xs text-earth/60">Папір, акварель, 2025</p>
+                    </div>
+                </div>
+                <!-- Карточка работы 2 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition border border-warmSand">
+                    <div class="h-72 bg-softYellow flex items-center justify-center text-earth/40 group-hover:scale-105 transition duration-300">
+                        <span class="text-sm font-serif italic">Ілюстрація з жабкою</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg mb-1">Ранкова кава у лісі</h3>
+                        <p class="text-xs text-earth/60">Акварель, змішана техніка</p>
+                    </div>
+                </div>
+                <!-- Карточка работы 3 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition border border-warmSand">
+                    <div class="h-72 bg-softYellow flex items-center justify-center text-earth/40 group-hover:scale-105 transition duration-300">
+                        <span class="text-sm font-serif italic">Авторський колаж</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg mb-1">Серія «Котики та мишенята»</h3>
+                        <p class="text-xs text-earth/60">Колаж, авторська поліграфія</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Крамничка / Продукція -->
+    <section id="shop" class="py-24 bg-warmSand/50">
+        <div class="max-w-6xl mx-auto px-6 space-y-12">
+            <div class="text-center space-y-3">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold">Крамничка</h2>
+                <p class="text-earth/70">Що можна придбати у Майстерні Котляр</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Товар 1 -->
+                <div class="bg-cream rounded-2xl p-6 shadow-sm border border-warmSand flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 bg-softYellow rounded-xl mb-4 flex items-center justify-center text-earth/40 font-serif italic">Листівки</div>
+                        <h3 class="font-bold text-xl mb-2">Авторські листівки</h3>
+                        <p class="text-sm text-earth/70 mb-4">Набір теплих листівок із затишними ілюстраціями для близьких.</p>
+                    </div>
+                    <a href="https://instagram.com/daria.kotliart" target="_blank" class="block text-center bg-earth text-cream py-3 rounded-xl font-semibold hover:bg-terra transition">Замовити</a>
+                </div>
+                <!-- Товар 2 -->
+                <div class="bg-cream rounded-2xl p-6 shadow-sm border border-warmSand flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 bg-softYellow rounded-xl mb-4 flex items-center justify-center text-earth/40 font-serif italic">Стікерпаки</div>
+                        <h3 class="font-bold text-xl mb-2">Стікери та мерч</h3>
+                        <p class="text-sm text-earth/70 mb-4">Вінілові стікери з жабками, котиками та лісовими мотивами для блокнотів.</p>
+                    </div>
+                    <a href="https://instagram.com/daria.kotliart" target="_blank" class="block text-center bg-earth text-cream py-3 rounded-xl font-semibold hover:bg-terra transition">Замовити</a>
+                </div>
+                <!-- Товар 3 -->
+                <div class="bg-cream rounded-2xl p-6 shadow-sm border border-warmSand flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 bg-softYellow rounded-xl mb-4 flex items-center justify-center text-earth/40 font-serif italic">Оригінали</div>
+                        <h3 class="font-bold text-xl mb-2">Оригінальні картини</h3>
+                        <p class="text-sm text-earth/70 mb-4">Справжні акварельні роботи в єдиному екземплярі для вашого дому.</p>
+                    </div>
+                    <a href="https://instagram.com/daria.kotliart" target="_blank" class="block text-center bg-earth text-cream py-3 rounded-xl font-semibold hover:bg-terra transition">Замовити</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакти -->
+    <section id="contacts" class="py-24 bg-cream">
+        <div class="max-w-3xl mx-auto px-6 text-center space-y-8">
+            <h2 class="font-serif text-3xl md:text-4xl font-bold">Зв'язатися зі мною</h2>
+            <div class="w-16 h-0.5 bg-terra mx-auto"></div>
+            <p class="text-earth/80">
+                Маєте питання щодо замовлень, співпраці чи просто хочете сказати добре слово? Пишіть у соцмережі!
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 pt-4">
+                <a href="https://instagram.com/daria.kotliart" target="_blank" class="bg-earth text-cream px-8 py-3.5 rounded-full font-semibold shadow-md hover:bg-terra transition flex items-center gap-2">
+                    📸 Instagram: @daria.kotliart
+                </a>
+                <a href="https://dariakotliart.carrd.co" target="_blank" class="border border-earth/30 px-8 py-3.5 rounded-full font-semibold hover:border-earth transition flex items-center gap-2">
+                    🌐 Сайт-візитка (Carrd)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Підвал -->
+    <footer class="bg-warmSand py-8 border-t border-earth/10 text-center text-sm text-earth/70">
+        <p>© 2026 Майстерня Котляр. Створено з теплом для Дар'ї 🌿</p>
+    </footer>
+
+</body>
+</html>
